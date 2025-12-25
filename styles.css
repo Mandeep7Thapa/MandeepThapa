@@ -1,0 +1,179 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: poppins, sans-serif, serif;
+}
+.main-container{
+    background-color: #3F302B;
+    display: flex;
+}
+.sub-container {
+    margin: 2rem;
+    background-color: #FFEFE2;
+    width: 100%;
+    height: 100%;
+}
+.header{
+    display: flex;
+    width: 100%;
+    height: 6rem;
+    justify-content: space-around;
+    align-items: center;
+}
+.bag{
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: #ffffff;
+    height: 35px;
+    width: 30px;
+    padding: 6px;
+}
+.search{
+    display: flex;
+    gap: 4rem;
+    align-items: center; 
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 3rem;
+}
+.header-nav{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+input, button{
+  border: none;
+  border-radius: 15px;
+  height: fit-content;
+  padding: 10px 10px;
+  box-shadow: 13px 10px 15px 2px rgba(0, 0, 0, 0.42);
+}
+.body{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 30rem;
+    overflow: hidden;
+}
+.left{
+    padding-top: 5rem;
+    margin-left: 4rem;
+}
+.middle{
+    margin-left: 5rem;
+}
+.right{
+    margin-right: 4rem;
+    padding-top: 1rem;
+    margin-left: 2rem;
+}
+.side{
+    display: flex;
+    gap: 1rem;
+    margin-top: 4rem;
+}
+.background{
+    border-radius: 50%;
+    width: 20rem;
+    height: 20rem;
+    margin-top: 6rem;
+    background-color: #51634B;
+}
+.background img{
+    width: 14rem;
+    height: 20rem;
+    margin-left: 3rem;
+}
+img.shopping-cart{
+    width: 1rem;
+    height: 1rem;
+}
+.money{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+}
+button{
+    width: 10rem;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.side img{
+    width: 3rem;
+    height: 3rem;
+}
+.side p{
+    font-size: 13px;
+    line-height: 1rem;
+}
+
+.last{
+    width: 70%;
+    height: 10rem;
+    border: 1px solid black;
+    border-radius: 30px;
+    display: flex;
+    margin-left: 14rem;
+    margin-top: 10rem;
+    margin-bottom: 10rem;
+    background-color: #3F302B;
+    color: white;
+    justify-content: space-around;
+    align-items: center;
+     position: relative;
+}
+.last img{
+    width: 7rem;
+    height: 9rem;
+    margin-left: 2rem;
+}
+.pink, .green, .brown{
+    border-radius: 50%;
+    height: 11rem;
+    width: 11rem;
+    position: absolute;
+    opacity: 0.8;
+}
+.pink{
+    background-color: #ED90D7;
+    left: 4rem;
+    bottom: 4rem;
+    
+}
+.green{
+    background-color: #738C6C;
+    bottom: 4rem;
+}
+.brown{
+    background-color: #9A7E4E;
+    right: 4rem;
+    bottom: 4rem;
+}
+.last-text{
+    text-align: center;
+    margin-top: 2.5rem;
+}
+.last-text p{
+    font-size: 13px;
+}
+li:hover{
+    color: #9A7E4E;
+    cursor: pointer;
+}
+.bag:hover{
+    cursor: pointer;
+    background-color:#9A7E4E;
+}
+.pink:hover, .green:hover, .brown:hover{
+    opacity: 1;
+}
+button:hover{
+    box-shadow: 10px 50px 20px rgb(104, 95, 95) inset;
+}
